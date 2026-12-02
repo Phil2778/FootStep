@@ -318,7 +318,12 @@ const localImages = {
   seychelles: "seychelles.png",
   dolomites: "dolomites.png",
   cappadocia: "cappadoce.png",
-  marrakech: "marrakech.png"
+  marrakech: "marrakech.png",
+  dubrovnik: "dubrovnik.png",
+  istanbul: "istanbul.png",
+  maldives: "maldives.png",
+  patagonia: "patagonie.png",
+  norway: "fjords.png"
 };
 
 // ==========================================
