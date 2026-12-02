@@ -317,7 +317,8 @@ const localImages = {
   lisbon: "lisbonne.png",
   seychelles: "seychelles.png",
   dolomites: "dolomites.png",
-  cappadocia: "cappadoce.png"
+  cappadocia: "cappadoce.png",
+  marrakech: "marrakech.png"
 };
 
 // ==========================================
@@ -449,7 +450,7 @@ function renderCards() {
             data-detail="${destination.id}"
             aria-label="Découvrir ${destination.name}"
           >
-            ↗
+            
           </button>
         </div>
       </div>
@@ -605,7 +606,7 @@ function openJournal() {
     }
 
     <button class="btn btn-dark" id="journalExplore">
-      Explorer les destinations ↗
+      Explorer les destinations 
     </button>
   `;
 
@@ -691,7 +692,7 @@ function renderQuiz() {
     <button class="btn btn-dark" id="quizBack">
       ${quizStep === 0
         ? "Passer le questionnaire"
-        : "← Retour"}
+        : " Retour"}
     </button>
   `;
 
@@ -774,7 +775,7 @@ function showQuizResults() {
     `).join("")}
 
     <button class="btn btn-dark" id="quizExplore">
-      Explorer toutes les destinations ↗
+      Explorer toutes les destinations 
     </button>
   `;
 
@@ -878,3 +879,4 @@ $("#year").textContent = new Date().getFullYear();
 
 saveFavorites();
 renderCards();
+

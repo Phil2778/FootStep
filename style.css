@@ -616,3 +616,31 @@ footer { background: #e9ebe4; padding: 50px 5%; }
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Croix de fermeture des fenêtres */
+
+.modal-close {
+    background: transparent;
+    border: none;
+    color: #1c3025;
+    outline: none;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.modal-close:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.modal-close:focus-visible {
+    outline: 2px solid #71817b;
+    outline-offset: 4px;
+    border-radius: 50%;
+}
+
+@media (pointer: coarse) {
+    .modal-close:focus:not(:focus-visible) {
+        outline: none;
+    }
+}
